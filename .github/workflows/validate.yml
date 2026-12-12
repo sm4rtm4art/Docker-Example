@@ -75,7 +75,7 @@ jobs:
       - name: Populate Maven cache before offline dependency analysis
         run: mvn --batch-mode --file docker-mastery-multitrack/02-language-quickstart/java/pom.xml dependency:go-offline
       # Advisory report: findings require review; this is not a release approval.
-      - uses: aquasecurity/trivy-action@8f28faec26515256b6d22074d1d2a8986f4cbd87
+      - uses: aquasecurity/trivy-action@475ab18123c21804f6ef7a5d0f5c80d7f136cc78
         env:
           TRIVY_OFFLINE_SCAN: "true"
         with:
